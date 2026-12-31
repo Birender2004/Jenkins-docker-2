@@ -42,7 +42,7 @@ pipeline{
                 echo "Yesssssssssssss Successsssssssss"
             }
             failure{
-                echo "Noooooooooooooooo..... Failure................"
+                echo "Noooooooooooooooo..... Failure..............."
             }
         }
 }
